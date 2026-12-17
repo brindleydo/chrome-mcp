@@ -1,0 +1,22 @@
+{
+	"name": "chrome-mcp",
+	"version": "3.0.0",
+	"description": "MCP server for controlling Chrome via CDP",
+	"main": "src/server.js",
+	"scripts": {
+		"start": "node src/server.js",
+		"http": "node src/server.js --http"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.32.2",
+		"puppeteer-core": "^26.2.0",
+		"zod": "^4.6.7"
+	},
+	"bin": {
+		"chrome-mcp": "src/server.js"
+	}
+}

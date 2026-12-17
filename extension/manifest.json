@@ -1,0 +1,8 @@
+{
+	"manifest_version": 3,
+	"name": "chrome-mcp tab groups",
+	"description": "Lets chrome-mcp put each agent session's tabs into a named Chrome tab group.",
+	"version": "1.0.0",
+	"permissions": ["tabs", "tabGroups", "debugger"],
+	"background": { "service_worker": "sw.js" }
+}

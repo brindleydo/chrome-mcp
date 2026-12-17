@@ -1,0 +1,9 @@
+node_modules/
+chrome-data/
+downloads/
+screenshots/
+test/.profile/
+test/.downloads/
+token.txt
+test/.out/
+flags.json.bak
